@@ -1,7 +1,6 @@
 # Repositories to contribute NVDA add-ons
 
 ## NVDA add-ons
-<div role="grid">
 
 | Repo | Author |
 | --- | --- |
@@ -12,7 +11,6 @@
 | [eMule](https://github.com/nvdaes/emule) | Noelia, Chris, Alberto |
 | [placeMarkers](https://github.com/nvdaes/placemarkers) | Noelia, Chris |
 
-</div>
 ## Related projects
 
 | Repo | Author |
