@@ -4,7 +4,7 @@ The following is a set of guidelines that current and potential add-on authors s
 
 ## General ##
 
-1. Use the addonTemplate from http://bitbucket.org/nvdaaddonteam/addonTemplate
+1. Use the addonTemplate from http://github.com/nvdaaddons/addonTemplate
 2. Addon name should not contain "nvda", "plugin", "appmodule", "globalPlugin" as part of its name, the user should not have to worry about implementational issues.
 3. Addon name should be of the form "name", or "firstSecond" or "first_second"
 examples: "word", "dropbox", "extendedWinamp", "resourceMonitor" or "resource_monitor". Dashes in names are currently not supported by the automated system.
