@@ -4,10 +4,10 @@
 
 | Repo | Author |
 | --- | --- |
-| [reportSymbols](https://github.com/nvdaes/reportsymbols) | Noelia Ruiz Martínez |
-| [clipContentsDesigner](https://github.com/nvdaes/clipcontentsdesigner) | Noelia Ruiz Martínez |
-| [readFeeds](https://github.com/nvdaes/readfeeds) | Noelia Ruiz Martínez, Mesar Hameed |
-| [emoticons](https://github.com/nvdaes/emoticons) | Chris Leo, Noelia Ruiz Martínez, Mesar Hameed, Francisco Javier Estrada Martínez |
+| [reportSymbols](https://github.com/nvdaes/reportsymbols) | Noelia Ruiz MartÃ­nez |
+| [clipContentsDesigner](https://github.com/nvdaes/clipcontentsdesigner) | Noelia Ruiz MartÃ­nez |
+| [readFeeds](https://github.com/nvdaes/readfeeds) | Noelia Ruiz MartÃ­nez, Mesar Hameed |
+| [emoticons](https://github.com/nvdaes/emoticons) | Chris Leo, Noelia Ruiz MartÃ­nez, Mesar Hameed, Francisco Javier Estrada MartÃ­nez |
 | [eMule](https://github.com/nvdaes/emule) | Noelia, Chris, Alberto |
 | [placeMarkers](https://github.com/nvdaes/placemarkers) | Noelia, Chris |
 
