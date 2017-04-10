@@ -9,6 +9,7 @@
 | [readFeeds](https://github.com/nvdaes/readfeeds) | Noelia Ruiz Martínez, Mesar Hameed |
 | [emoticons](https://github.com/nvdaes/emoticons) | Chris Leo, Noelia Ruiz Martínez, Mesar Hameed, Francisco Javier Estrada Martínez |
 | [eMule](https://github.com/nvdaes/emule) | Noelia, Chris, Alberto |
+| [focusHighlight](https://github.com/nvdajp/focusHighlight) | Takuya Nishimoto |
 | [placeMarkers](https://github.com/nvdaes/placemarkers) | Noelia, Chris |
 
 ## Related projects
