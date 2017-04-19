@@ -4,6 +4,7 @@
 
 | Repo | Author |
 | --- | --- |
+| [Review Cursor Copier](https://github.com/tuukkao/nvda-reviewCursorCopier) | Tuukka Ojala |
 | [reportSymbols](https://github.com/nvdaes/reportsymbols) | Noelia Ruiz Martínez |
 | [clipContentsDesigner](https://github.com/nvdaes/clipcontentsdesigner) | Noelia Ruiz Martínez |
 | [readFeeds](https://github.com/nvdaes/readfeeds) | Noelia Ruiz Martínez, Mesar Hameed |
