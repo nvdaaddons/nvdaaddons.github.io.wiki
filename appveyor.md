@@ -60,7 +60,7 @@ Now, the release will be created and binary-1.0.nvda-addon will be attached on G
 
 - [Appveyor.yml reference](https://www.appveyor.com/docs/appveyor-yml/)
 - [Publishing artifacts to GitHub Releases | AppVeyor](https://www.appveyor.com/docs/deployment/github/#configuring-in-appveyoryml)
-- [Syntax of the release name value in the deploy section of the appveyor.yml configuration file / Questions / Discussion Area - AppVeyor Support](http://help.appveyor.com/discussions/questions/9221-syntax-of-the-release-name-value-in-the-deploy-section-of-the-appveyoryml-configuration-file)
+- [Syntax of the release name value in the deploy section of the appveyor.yml configuration file](http://help.appveyor.com/discussions/questions/9221-syntax-of-the-release-name-value-in-the-deploy-section-of-the-appveyoryml-configuration-file)
 - [mesa/appveyor.yml at master · anholt/mesa](https://github.com/anholt/mesa/blob/master/appveyor.yml)
 - [Discussion on the NVDA add-ons mailing list](https://nvda-addons.groups.io/g/nvda-addons/topic/6220467)
 
