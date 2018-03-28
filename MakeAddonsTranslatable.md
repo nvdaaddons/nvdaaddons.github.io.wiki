@@ -6,9 +6,9 @@
 2. A member of the NVDA add-on team creates a repo for the add-on at
 <https://bitbucket.org/nvdaaddonteam>
 	- If the author has a Bitbucket account, s/he can request admin access to the add-on repo, and write access to [add-on files](https://bitbucket.org/nvdaaddonteam/addonFiles).
-	- The add-on repo must contain a branch named stable, where authors or other people with write access to the repo should merge code considered stable when the add-on is updated. This branch is used to send translatable messages to, and receive l10n updates from, the [NVDA translation repo](http://subversion.assembla.com/svn/screenReaderTranslations). Also, 
+	- The add-on repo must contain a branch named stable, where authors or other people with write access to the repo should merge code considered stable when the add-on is updated. This branch is used to send translatable messages to, and receive l10n updates from, the [NVDA translation repo](http://subversion.assembla.com/svn/screenReaderTranslations).
 
-3. Admins register the add-on and commit settings for translators from Exbi server <nvdal10n@exbi.nvaccess.org>:
+3. Admins register the add-on and commit settings for translators from Exbi server (nvdal10n@exbi.nvaccess.org):
 	- cd into mr
 	- mr up
 	- cd available.d
