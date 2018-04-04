@@ -26,6 +26,7 @@
 ## Related links ##
 
 - [Adding a New Language to Ikiwiki](https://github.com/nvaccess/l10n-code/wiki/Adding-a-New-Language-to-Ikiwiki)
+- [mr documentation](https://www.systutorials.com/docs/linux/man/1-mr/)
 
 ## Aknowledgements ##
 
