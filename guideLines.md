@@ -38,7 +38,7 @@ examples: "word", "dropbox", "extendedWinamp", "resourceMonitor" or "resource_mo
     - do use:
     config_file = os.path.join(globalVars.appArgs.configPath,"addonName.ini")
 6. Unless there is a good reason for it, it is recommended to use config.conf so add-on settings (particularly for global plugins) can be made available to configuration profiles.
-	7. When working on a new or modifying a major feature, create/use branches other than master branch, as it helps merging and code review (via pull request) process and to find bugs easily.
+7. When working on a new or modifying a major feature, create/use branches other than master branch, as it helps merging and code review (via pull request) process and to find bugs easily.
 
 ## Documentation and key bindings ##
 
