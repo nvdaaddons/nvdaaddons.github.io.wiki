@@ -72,7 +72,7 @@ notifications:
 
 ```
 
-3. Replace notificationsEmailAddress.example.com with a valid email address.
+Replace notificationsEmailAddress.example.com with a valid email address.
 
 Here is a [topic in groups.io mailing list as a real example](https://nvdaes.groups.io/g/NVDAADDONSCOMMITS/topic/build_completed/27377767)
 
