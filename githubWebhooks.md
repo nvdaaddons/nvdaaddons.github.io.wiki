@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This can be helpful to receive notifications, for example on a mailing list, when Gitub repos trigger push events, i.e., when new code or tags are pushed in the development process of add-ons.
+This can be helpful to receive notifications, for example on a mailing list, when Gitub repos trigger push events, i.e., when new code or tags are pushed in the add-ons development process.
 
 ## Procedure
 
