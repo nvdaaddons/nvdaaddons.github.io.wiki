@@ -6,15 +6,11 @@ This can be helpful to receive notifications, for example on a mailing list, whe
 
 ## Procedure
 
-
 ### Create a Google web app 
 
-1. Copy this sample code in an accessible editor, such as Notepadd++ or Notepad:
-<script src="https://gist.github.com/nvdaes/c5cb65b148e6e989d3e243b61719a80a.js"></script>
-It's available at
-https://gist.github.com/nvdaes/c5cb65b148e6e989d3e243b61719a80a/raw/4f5129705fa49b01ff5434535492870ac2c750e5/githubPushNotifier.gs
+1. Copy this [script sample](https://gist.github.com/nvdaes/c5cb65b148e6e989d3e243b61719a80a/raw/4f5129705fa49b01ff5434535492870ac2c750e5/githubPushNotifier.gs) in an accessible editor, such as Notepadd++ or Notepad:
 
-2. Replace email@example.com with the email address you want to use, for instance, using the email integration of groups.io.
+2. Replace email@example.com with the email address you want to use, for instance, using the [groups.io email integration](https://groups.io/static/features).
 
 3. Create a project at
 https://script.google.com
