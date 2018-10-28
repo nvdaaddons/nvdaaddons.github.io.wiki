@@ -15,7 +15,7 @@ This can be helpful to receive notifications, for example on a mailing list, whe
 3. Create a project at
 https://script.google.com
 
-	- In the multi-line edit box, copy your modified script.
+	- In the multi-line edit box, copy your modified script and press control+s to save.
 	- Select Publish > Deploy as web app.
 	- Under Execute the app as, select run with your account.
 	- Under Who has access to the app, select Anyone, even anonymous.
