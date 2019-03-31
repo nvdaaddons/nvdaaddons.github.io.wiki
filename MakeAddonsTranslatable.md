@@ -14,7 +14,8 @@
 	- cd available.d
 	- mr registerAddon addonRepoName
 	- git push
-	- cd into mr- mr up
+	- cd into mr
+	- mr up
 	- cd into addons/addonRepoName
 	- mr addon2settings
 	- cd ~/mr/srt
