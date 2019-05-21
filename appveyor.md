@@ -21,7 +21,7 @@ git pull
 
 3. If you don't have it, [create a personal API access token](https://github.com/settings/tokens) and [encrypt it](https://ci.appveyor.com/tools/encrypt).
 
-4. In the appveyor.yml file, <details><summary>replace the value provided for the secure key with your encrypted token.</summary> For instance, instead of
+4. In the appveyor.yml file, replace the value provided for the secure key with your encrypted token. For instance, instead of
 
 ```
   auth_token:
