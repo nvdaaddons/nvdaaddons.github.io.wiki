@@ -9,14 +9,14 @@ It works for add-ons based on the [Add-on Template](https://github.com/nvdaaddon
 ### Setting AppVeyor for add-ons
 
 1. <details><summary>Get the code of an add-on.</summary>
-
-Example:
-
-```
+<p>
+Example:</p>
+<p>
+<code>
 git clone https://github.com/username/repo
 
 git pull
-```
+</code>
 </details>
 2. In the root of the add-on folder (where the sconstruct file is placed), paste this [AppVeyor configuration file](https://gist.github.com/nvdaes/a486e45b98566d530688f6da9ce75f84/raw/d05b620185a58327b39da1215cf3c13c01249031/appveyor.yml) (appveyor.yml).
 
