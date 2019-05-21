@@ -8,16 +8,15 @@ It works for add-ons based on the [Add-on Template](https://github.com/nvdaaddon
 
 ### Setting AppVeyor for add-ons
 
-1. <details><summary>Get the code of an add-on.</summary>
-<p>
-Example:</p>
-<p>
-<code>
+1. Get the code of an add-on.
+
+Example:
+
+```
 git clone https://github.com/username/repo
 
 git pull
-</code>
-</details>
+```
 2. In the root of the add-on folder (where the sconstruct file is placed), paste this [AppVeyor configuration file](https://gist.github.com/nvdaes/a486e45b98566d530688f6da9ce75f84/raw/d05b620185a58327b39da1215cf3c13c01249031/appveyor.yml) (appveyor.yml).
 
 3. If you don't have it, [create a personal API access token](https://github.com/settings/tokens) and [encrypt it](https://ci.appveyor.com/tools/encrypt).
@@ -33,7 +32,7 @@ git pull
 auth_token:
     secure: yourEncryptedToken
 ```
-</details>.
+
 Now, you can paste your appveyor.yml file to any add-on posted on your GitHub account.
 
 5. [Sign in with AppVeyor](https://www.appveyor.com/).
