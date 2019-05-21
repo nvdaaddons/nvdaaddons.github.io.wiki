@@ -55,7 +55,7 @@ git push origin 1.0
 
 Now, the release will be created and binary-1.0.nvda-addon will be attached on GitHub.
 
-Bonus track: Also, Abdel has created an [appveyorForFTP.yml file](https://gist.github.com/nvdaes/a486e45b98566d530688f6da9ce75f84#file-appveyorforftp-yml) for releasing using an FTP server.
+Bonus track: Also, Abdel has created an [appveyorForFTP.yml file](https://gist.githubusercontent.com/nvdaes/a486e45b98566d530688f6da9ce75f84/raw/46236e04b02de117f9edbb30aaf626692116b6c3/appveyorForFTP.yml) for releasing using an FTP server.
 
 
 ## Procedure to receive notifications about commits
