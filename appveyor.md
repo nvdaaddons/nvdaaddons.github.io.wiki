@@ -21,6 +21,13 @@ git pull
 
 3. If you don't have it, [create a personal API access token](https://github.com/settings/tokens) and [encrypt it](https://ci.appveyor.com/tools/encrypt).
 
+	Note: you may need to set the following token scopes to avoid  inconvenience when releasing from tags:
+
+	- notifications
+	- public_repo
+	- repo:status
+	- repo_deployment
+
 4. In the appveyor.yml file, replace the value provided for the secure key with your encrypted token. For instance, instead of
 
 ```
