@@ -13,6 +13,7 @@
 | [eMule](https://github.com/nvdaes/emule) | Noelia, Chris, Alberto |
 | [focusHighlight](https://github.com/nvdajp/focusHighlight) | Takuya Nishimoto |
 | [placeMarkers](https://github.com/nvdaes/placemarkers) | Noelia, Chris |
+| [Beep Keyboard](https://github.com/david-acm/beepKeyboard) | David CM |
 
 ## Related projects
 
