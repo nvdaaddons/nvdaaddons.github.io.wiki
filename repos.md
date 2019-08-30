@@ -4,6 +4,7 @@
 
 | Repo | Author |
 | --- | --- |
+| [Debug Helper](https://github.com/XLTechie/debugHelper) | Luke Davis |
 | [Lambda](https://github.com/lambda-nvda/lambdanvda) | Alberto Zanella |
 | [Review Cursor Copier](https://github.com/tuukkao/nvda-reviewCursorCopier) | Tuukka Ojala |
 | [reportSymbols](https://github.com/nvdaes/reportsymbols) | Noelia Ruiz Martínez |
