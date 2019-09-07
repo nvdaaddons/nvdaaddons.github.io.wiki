@@ -29,13 +29,13 @@
 
 Note: Maintainers may follow other procedures. This info is only provided for convenience, according to discussions like this [topic about repos management](https://nvda-addons.groups.io/g/nvda-addons/message/9418).
 
-- # Clone the maintainer repo:
+- Clone the maintainer repo:
 	```git clone https://github.com/githubUserName/addonRepoName```
-- # Add remote for Bitbucket repo:
+- Add remote for Bitbucket repo:
 	```git remote add bitbucket https://bitbucket.org/nvdaaddonteam/addonRepoName```
-- # Fetch Bitbucket repo:
+- Fetch Bitbucket repo:
 	```git fetch bitbucket```
-- # Track the stable branch:
+- Track the stable branch:
 	```git checkout -t bitbucket/stable```
 - Periodically:
 	- From stable branch:
