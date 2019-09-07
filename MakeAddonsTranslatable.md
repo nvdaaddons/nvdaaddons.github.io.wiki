@@ -30,23 +30,23 @@
 Note: Maintainers may follow other procedures. This info is only provided for convenience, according to discussions like this [topic about repos management](https://nvda-addons.groups.io/g/nvda-addons/message/9418).
 
 - Clone the maintainer repo:
-	```git clone https://github.com/githubUserName/addonRepoName```
+	- ```git clone https://github.com/githubUserName/addonRepoName```
 - Add remote for Bitbucket repo:
-	```git remote add bitbucket https://bitbucket.org/nvdaaddonteam/addonRepoName```
+	- ```git remote add bitbucket https://bitbucket.org/nvdaaddonteam/addonRepoName```
 - Fetch Bitbucket repo:
-	```git fetch bitbucket```
+	- ```git fetch bitbucket```
 - Track the stable branch:
-	```git checkout -t bitbucket/stable```
+	- ```git checkout -t bitbucket/stable```
 - Periodically:
 	- From stable branch:
-		```git pull``` # Get translations
-		```git merge master``` # Stable code containing translatable messages
-		```git push bitbucket stable```
+		- ```git pull``` # Get translations
+		- ```git merge master``` # Stable code containing translatable messages
+		- ```git push bitbucket stable```
 	- From master:
-		```git pull```
-		```git merge stable```
-		```git push origin master``` # Update translations
-		
+		- ```git pull```
+		- ```git merge stable```
+		- ```git push origin master``` # Update translations
+
 ### References for maintainers ###
 
 - [Push to multiple repos in one step](https://gist.githubusercontent.com/bjmiller121/f93cd974ff709d2b968f/raw/8f17c4d72ba8bd36aea0ec0cf344a8197fa648e8/multiple-push-urls.md)
