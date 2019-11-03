@@ -98,6 +98,6 @@ Anyway, if you want to use AppVeyor:
 - [Discussion on the NVDA add-ons mailing list](https://nvda-addons.groups.io/g/nvda-addons/topic/6220467)
 - [Updates for appveyor by Abdel on the NVDA add-ons mailing list](https://nvda-addons.groups.io/g/nvda-addons/topic/31686195#7943)
 
-## Aknowledgements
+## Acknowledgements
 
 Thanks to @abdel792, @derekriemer and @tuukao for making this possible.
