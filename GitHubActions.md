@@ -21,12 +21,12 @@ This works for add-ons based on the [Add-on Template](https://github.com/nvdaadd
 
 3. Under the root folder of the add-on repository, create a `.github/workflows` subdirectory.
 
-4. Inside the ``repositoryRootFolder/.github/workflows` subfolder, you can paste this [GitHub workflow file](https://gist.githubusercontent.com/nvdaes/05451e4e6065bf67a2f121b3028de5ec/raw/5fc51f0b0bbeb807d22f5bceb7eafcec1e0911c1/addon.yml). File extension should be .yml (or .yaml).
+4. Inside the `repositoryRootFolder/.github/workflows` subfolder, you can paste this [GitHub workflow file](https://gist.githubusercontent.com/nvdaes/05451e4e6065bf67a2f121b3028de5ec/raw/5fc51f0b0bbeb807d22f5bceb7eafcec1e0911c1/addon.yml). File extension should be .yml (or .yaml).
 
 - The above workflow will be triggered on push and pull request events.
 - Errors detected by Flake8 will be shown, but won't stop the workflow, so that the add-on can be built or released even when syntax or style errors are found.
 
-Here is info about [Viewing and managing GitHub workflows](https://help.github.com/en/actions/configuring-and-managing-workflows/managing-a-workflow-run).
+Here is info about [viewing and managing GitHub workflows](https://help.github.com/en/actions/configuring-and-managing-workflows/managing-a-workflow-run).
 
 ### Releasing
 
