@@ -1,0 +1,44 @@
+From 612c168585056a4d501de96828dcd3336d053bf5 Mon Sep 17 00:00:00 2001
+From: Mesar Hameed <mesar.hameed@gmail.com>
+Date: Sun, 3 Nov 2019 18:56:33 +0000
+Subject: [PATCH] fix typos
+
+---
+ MakeAddonsTranslatable.md | 4 ++--
+ appveyor.md               | 2 +-
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/MakeAddonsTranslatable.md b/MakeAddonsTranslatable.md
+index 940011e..cadbb31 100644
+--- a/MakeAddonsTranslatable.md
++++ b/MakeAddonsTranslatable.md
+@@ -1,4 +1,4 @@
+-# Make add-ons translatable throught the NVDA's translation system #
++# Make add-ons translatable throughout the NVDA's translation system #
+ 
+ ## Steps ##
+ 
+@@ -76,7 +76,7 @@ The maintainer should fulfill the following criteria:
+ - [Adding a New Language to Ikiwiki](https://github.com/nvaccess/l10n-code/wiki/Adding-a-New-Language-to-Ikiwiki)
+ - [mr documentation](https://www.systutorials.com/docs/linux/man/1-mr/)
+ - [Thread about repo management and registration, started by Joseph Lee](https://nvda-addons.groups.io/g/nvda-addons/message/6937)
+-## Aknowledgements ##
++## Acknowledgements ##
+ 
+ This document is based on work and information provided by Mesar Hameed and James Teh.
+ 
+diff --git a/appveyor.md b/appveyor.md
+index da86b5e..fc2738c 100644
+--- a/appveyor.md
++++ b/appveyor.md
+@@ -98,6 +98,6 @@ Anyway, if you want to use AppVeyor:
+ - [Discussion on the NVDA add-ons mailing list](https://nvda-addons.groups.io/g/nvda-addons/topic/6220467)
+ - [Updates for appveyor by Abdel on the NVDA add-ons mailing list](https://nvda-addons.groups.io/g/nvda-addons/topic/31686195#7943)
+ 
+-## Aknowledgements
++## Acknowledgements
+ 
+ Thanks to @abdel792, @derekriemer and @tuukao for making this possible.
+-- 
+2.11.0
+
