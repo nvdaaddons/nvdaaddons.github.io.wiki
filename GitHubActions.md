@@ -2,7 +2,7 @@
 
 This document is based on the [article about Appveyor](https://github.com/nvdaaddons/nvdaaddons.github.io/wiki/appveyor).
 
-## Procedure to build, test with NVDA checking for translator comments and BOM/ASCII characters, lint diffs and attach nvda-addon files to releases on GitHub
+## Procedure to build, test with NVDA, lint diffs and attach addon binaries to releases on GitHub
 
 ### Setting GitHub Actions for add-ons
 
@@ -23,9 +23,7 @@ This works for add-ons based on the [Add-on Template](https://github.com/nvdaadd
 
 4. Under the root folder of the add-on repository, create a `.github/workflows` subdirectory.
 
-5. Inside the `repositoryRootFolder/.github/workflows` subfolder, you can include GitHub workflow files (.yml or .yaml). Feel free to use, for example, workflows available at
-
-<https://github.com/nvdaes/clipContentsDesigner/tree/master/.github/workflows>
+5. Inside the `repositoryRootFolder/.github/workflows` subfolder, you can include GitHub workflow files (.yml or .yaml). Feel free to use, for example, workflows available at <https://github.com/nvdaes/clipContentsDesigner/tree/master/.github/workflows>
 
 Here is info about [managing workflow runs](https://docs.github.com/en/free-pro-team@latest/actions/managing-workflow-runs).
 
@@ -70,7 +68,7 @@ git push origin 1.0-dev
 - [actions/create-release: An Action to create releases via the GitHub Release API](https://github.com/actions/create-release)
 - [svenstaro/upload-release-action: Upload files to a GitHub release](https://github.com/svenstaro/upload-release-action)
 
-### Aknowledgements ###
+## Aknowledgements ###
 
 The above workflows are created or based on work performed by @mhameed
 
