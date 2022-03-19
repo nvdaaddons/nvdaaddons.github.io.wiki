@@ -19,7 +19,6 @@ This works for add-ons based on the [Add-on Template](https://github.com/nvdaadd
 	```
 	
 
-
 1. Under the root folder of the add-on repository, create a `.github/workflows` subdirectory.
 
 1. Inside the `repositoryRootFolder/.github/workflows` subfolder, you can include GitHub workflow files (.yml or .yaml). Feel free to use, for example, workflows available at <https://github.com/nvdaes/clipContentsDesigner/tree/main/.github/workflows>
@@ -33,9 +32,9 @@ To post a new release of an add-on:
 1. In the `.github/workflows` subfolder of your repo, copy the [manualRelease.yaml file](https://github.com/nvdaes/clipContentsDesigner/blob/main/.github/workflows/manualRelease.yaml)
 1. Run the workflow specifying the version and if it should be a prerelease (true or false). You can use [GitHub CLI](https://cli.github.com)
 
-Example
+	Example
 
-From the root folder of your repo, type: `gh workflow run -f version=x.y.z -f prerelease=true`
+	From the root folder of your repo, type: `gh workflow run -f version=x.y.z -f prerelease=true`
 
 Now, the release will be created and binary-x.y.z.nvda-addon and sha-256.txt will be attached on GitHub.
 
