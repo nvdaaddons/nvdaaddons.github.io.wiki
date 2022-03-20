@@ -36,7 +36,7 @@ To post a new release of an add-on:
 
 	From the root folder of your repo, type: `gh workflow run -f version=x.y.z -f prerelease=true`
 
-Now, the release will be created and binary-x.y.z.nvda-addon and sha-256.txt will be attached on GitHub.
+Now, the release will be created and binary-x.y.z.nvda-addon and sha256.txt will be attached on GitHub.
 
 ## References
 
