@@ -30,11 +30,17 @@ Here is info about [managing workflow runs](https://docs.github.com/en/actions/m
 To post a new release of an add-on:
 
 1. In the `.github/workflows` subfolder of your repo, copy the [manualRelease.yaml file](https://github.com/nvdaes/clipContentsDesigner/blob/main/.github/workflows/manualRelease.yaml)
-1. Run the workflow specifying the version and if it should be a prerelease (true or false). You can use [GitHub CLI](https://cli.github.com)
+1. Run the workflow specifying the version and if it should be a prerelease (true or false). It should be possible to use [GitHub CLI](https://cli.github.com)
 
 	Example
 
 	From the root folder of your repo, type: `gh workflow run -f version=x.y.z -f prerelease=true`
+
+1. If GitHub CLI cannot be used, probably due to this [bug on GitHub](https://github.com/actions/runner/issues/1483), run the workflow from GitHub web:
+
+  Example:
+  
+  Go to the webpage of a GitHub repo, Actions, choose the workflow you want to run, and provide the input parameters in the corresponding form, as explained in this [article about running workflows from GitHub](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow).
 
 Now, the release will be created and binary-x.y.z.nvda-addon and sha256.txt will be attached on GitHub.
 
