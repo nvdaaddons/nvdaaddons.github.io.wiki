@@ -1,5 +1,8 @@
 # Make add-ons translatable throughout the NVDA's translation system #
 
+
+Note: This document is superseed by [documentation in nvaccess/mrconfig repo](https://github.com/NVACCESS/MRCONFIG).
+
 ## Steps ##
 
 1. Authors request the inclusion of an add-on in the translation system via the [NVDA add-ons mailing list](https://nvda-addons.groups.io/g/nvda-addons).
